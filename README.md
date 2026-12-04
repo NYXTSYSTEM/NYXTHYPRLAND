@@ -56,7 +56,7 @@ Why **[noctalia?](https://github.com/noctalia-dev/noctalia)** i found a lot of r
 * super + c = **kill active program**
 * super + r = **launcher**
 * super + i = **select wallpaper**
-* super + o = **random wallpaper**
+* super + u = **random wallpaper**
 * super + , = **noctalia settings**
 * super + p = **noctalia home**
 
