@@ -43,7 +43,7 @@ hl.bind("ALT + Tab", hl.dsp.exec_cmd(ipc .. "window-switcher"))
 
 -- set a random wallpaper
 
-hl.bind(mainMod .. " + " .. "O", hl.dsp.exec_cmd(ipc .. "wallpaper-random"))
+hl.bind(mainMod .. " + " .. "U", hl.dsp.exec_cmd(ipc .. "wallpaper-random"))
 
 hl.bind(mainMod .. " + " .. "I", hl.dsp.exec_cmd(ipc .. "panel-toggle wallpaper"))
 
