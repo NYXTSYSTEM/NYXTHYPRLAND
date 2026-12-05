@@ -1,12 +1,11 @@
 [audio]
 enable_sounds = true
-sound_volume = 0.9999999776482582
 
 [bar.default]
-background_opacity = 0.8099999818950891
+background_opacity = 0.80999998189508915
 border_width = 2.0
 capsule = true
-capsule_thickness = 0.6599999889731407
+capsule_thickness = 0.65999998897314072
 concave_edge_corners = false
 end = [ "media", "notifications", "group:g1", "volume", "brightness", "battery" ]
 margin_edge = 3
@@ -63,8 +62,8 @@ widget_order = [
     [desktop_widgets.widget.desktop-widget-0000000000000003]
     box_height = 528.0
     box_width = 688.0
-    cx = 344.0000915527344
-    cy = 999.9999389648438
+    cx = 344.00009155273438
+    cy = 1000.0
     output = "eDP-1"
     placement_height = 1280.0
     placement_width = 2048.0
@@ -74,14 +73,14 @@ widget_order = [
         [desktop_widgets.widget.desktop-widget-0000000000000003.settings]
         background = false
         fade_when_idle = true
-        inner_diameter = 0.8
+        inner_diameter = 0.80000000000000004
         visualization_mode = "bars_rings"
 
     [desktop_widgets.widget.desktop-widget-0000000000000004]
     box_height = 208.0
     box_width = 464.0
     cx = 256.0
-    cy = 172.0000457763672
+    cy = 172.00004577636719
     output = "eDP-1"
     placement_height = 1280.0
     placement_width = 2048.0
@@ -92,7 +91,7 @@ widget_order = [
     box_height = 176.0
     box_width = 192.0
     cx = 144.0
-    cy = 408.00006103515625
+    cy = 408.00009155273438
     output = "eDP-1"
     placement_height = 1280.0
     placement_width = 2048.0
@@ -107,7 +106,7 @@ widget_order = [
     box_height = 0.0
     box_width = 0.0
     cx = 1904.0003662109375
-    cy = 126.0000228881836
+    cy = 126.00002288818359
     output = "eDP-1"
     placement_height = 1280.0
     placement_width = 2048.0
@@ -117,7 +116,7 @@ widget_order = [
 [dock]
 active_monitor_only = true
 auto_hide = true
-background_opacity = 0.8499999810010195
+background_opacity = 0.84999998100101948
 enabled = true
 reserve_space = false
 show_dots = true
@@ -173,7 +172,7 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
     box_height = 196.0
     box_width = 810.0
     cx = 1024.0
-    cy = 959.9999389648438
+    cy = 960.0
     output = "eDP-1"
     placement_height = 1280.0
     placement_width = 2048.0
@@ -192,7 +191,6 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
-        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = false
         show_weather = false
@@ -200,7 +198,7 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
     box_height = 208.0
     box_width = 352.0
-    cx = 240.0000457763672
+    cx = 240.00004577636719
     cy = 264.0
     output = "eDP-1"
     placement_height = 1280.0
@@ -221,20 +219,18 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-00000000000000
 
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
         background = false
-        bloom_intensity = 0.7000000000000001
+        bloom_intensity = 0.70000000000000007
         fade_when_idle = true
         inner_diameter = 0.75
         visualization_mode = "bars_rings"
 
-[osd.kinds]
-dnd = false
 
 [plugins]
 enabled = []
 
 [shell]
-avatar_path = "/home/nyxt/.config/avatar/profile.jpg"
 colorize_icons = true
+avatar_path = "/home/nice/Downloads/profile.jpg"
 panel_anchor_bar = "default"
 password_style = "random"
 polkit_agent = true
@@ -264,9 +260,6 @@ polkit_agent = true
     confirm_region = true
     directory = "/home/nice/Pictures"
 
-    [shell.session]
-    grid = true
-
 [theme]
 builtin = "Ayu"
 community_palette = "Oxocarbon"
@@ -275,21 +268,21 @@ wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "btop", "cava", "hyprland", "kitty" ]
-    community_ids = [ "discord", "neovim", "zed", "fastfetch", "obs", "hyprtoolkit", "bat" ]
+    community_ids = [ "neovim", "zed", "fastfetch", "hyprtoolkit", "bat" ]
 
 [wallpaper]
-directory = "~/.config/wallpapers"
+directory = "/home/nice/.config/wallpapers"
 fill_mode = "span"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/nyxt/.config/wallpapers/s1.jpg"
+    path = "/home/nice/.config/wallpapers/inverse2.jpg"
 
     [wallpaper.last]
-    path = "/home/nyxt/.config/wallpapers/s1.jpg"
+    path = "/home/nice/.config/wallpapers/inverse2.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/nyxt/.config/wallpapers/s1.jpg"
+    path = "/home/nice/.config/wallpapers/inverse2.jpg"
 
 [widget.audio_visualizer]
 bands = 51
